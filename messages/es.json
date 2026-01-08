@@ -1,0 +1,145 @@
+{
+  "Metadata": {
+    "title": "NextJS 16 Starter – RBAC e i18n Listo",
+    "description": "Plantilla moderna de Next.js 16 con Control de Acceso Basado en Roles, internacionalización, Aceternity UI y autenticación lista para producción"
+  },
+
+  "Landing": {
+    "title": "Bienvenido a NextJS 16 Starter",
+    "subtitle": "Aplicación moderna con RBAC e i18n lista",
+    "ctaLogin": "Iniciar Sesión",
+    "ctaRegister": "Comenzar Ahora"
+  },
+
+  "Auth": {
+    "login": {
+      "h1": "Iniciar Sesión",
+      "subtitle": "Ingresa tus credenciales para continuar",
+      "button": "Entrar"
+    },
+    "register": {
+      "h1": "Crear Cuenta Nueva",
+      "subtitle": "Únete hoy – solo toma un minuto",
+      "button": "Registrarse",
+      "success": "¡Cuenta creada con éxito! Por favor, inicia sesión."
+    },
+    "name": "Nombre Completo",
+    "email": "Correo Electrónico",
+    "password": "Contraseña",
+    "error": "Error de Autenticación",
+    "success": "Éxito",
+    "noAccount": "¿No tienes cuenta?",
+    "createAccount": "Regístrate ahora",
+    "hasAccount": "¿Ya tienes cuenta?",
+    "loginLink": "Iniciar sesión"
+  },
+
+  "Dashboard": {
+    "welcome": "¡Bienvenido de nuevo, {name}!",
+    "role": "Tu rol: {role}",
+    "adminTitle": "Panel de Administración",
+    "staffTitle": "Tablero de Personal",
+    "userTitle": "Mi Panel"
+  },
+
+  "Navbar": {
+    "projects": "Proyectos",
+    "about": "Acerca de",
+    "pricing": "Precios",
+    "login": "Iniciar Sesión",
+    "logout": "Cerrar Sesión"
+  },
+
+  "Sidebar": {
+  "dashboard": "Panel",
+  "projects": "Proyectos",
+  "web": "Web",
+  "settings": "Configuración",
+  "logout": "Cerrar sesión",
+  "lockTooltip": "Haz clic para bloquear la barra lateral (Fija)",
+  "unlockTooltip": "Haz clic para volver al modo Hover",
+  "appName": "Next16"
+},
+
+  "Common": {
+    "loading": "Cargando...",
+    "error": "Algo salió mal",
+    "success": "Operación exitosa"
+  },
+  "page": {
+  "protected": {
+    "dashboard": {
+      "welcome": "¡Bienvenido de nuevo, {name}!",
+      "role": "Tu rol: {role}",
+      "admin": {
+        "panel": {
+          "title": "Panel de Administración",
+          "desc": "Gestiona usuarios, roles y configuraciones del sistema.",
+          "btn": "Ir al Admin"
+        },
+        "users": {
+          "title": "Gestión de Usuarios",
+          "desc": "Ver, editar y eliminar usuarios.",
+          "btn": "Gestionar Usuarios"
+        },
+        "analytics": {
+          "title": "Analíticas",
+          "desc": "Ver estadísticas y reportes del sistema.",
+          "btn": "Ver Analíticas"
+        }
+      },
+      "user": {
+        "card": {
+          "title": "Bienvenido a tu Panel",
+          "desc": "Este es tu espacio personal. Revisa perfil, proyectos y configuraciones en la barra lateral."
+        }
+      }
+    }
+  }
+},
+
+  "Sidebar": {
+    "dashboard": "Tablero",
+    "projects": "Proyectos",
+    "web": "Web",
+    "users": "Gestión de Usuarios",
+    "settings": "Configuración"
+  },
+  "Settings": {
+    "profile": "Perfil",
+    "preferences": "Preferencias",
+    "account": "Cuenta",
+    "display_name": "Nombre para Mostrar",
+    "email_address": "Dirección de Correo",
+    "email_notice": "El correo electrónico es administrado por su proveedor de inicio de sesión.",
+    "save": "Guardar Cambios",
+    "appearance": "Apariencia",
+    "appearance_desc": "Cambiar entre modo oscuro o claro.",
+    "language": "Idioma",
+    "language_desc": "Seleccione su idioma preferido.",
+    "security": "Seguridad",
+    "security_desc": "Administre su contraseña y autenticación.",
+    "update_password": "Cambiar Contraseña",
+    "logout": "Cerrar Sesión",
+    "logout_desc": "Finalice su sesión actual de forma segura.",
+    "logout_button": "Cerrar Sesión"
+  },
+    "Admin": {
+      "title": "Gestión de Usuarios",
+      "subtitle": "Administrar acceso, roles y usuarios del sistema.",
+      "total_users": "Total de Usuarios",
+      "admins": "Administradores",
+      "table_user": "Usuario",
+      "table_role": "Rol",
+      "table_joined": "Se unió",
+      "table_actions": "Acciones",
+      "unnamed": "Sin nombre",
+      "make_admin": "Hacer Admin",
+      "make_staff": "Hacer Staff",
+      "make_user": "Hacer Usuario",
+      "delete": "Eliminar",
+      "confirm_delete": "¿Estás seguro de que quieres eliminar a este usuario?"
+    }
+  
+
+}

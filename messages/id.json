@@ -1,0 +1,148 @@
+{
+  "Metadata": {
+    "title": "NextJS 16 Starter – RBAC & i18n Siap",
+    "description": "Template Next.js 16 modern dengan Role-Based Access Control, internasionalisasi, Aceternity UI, dan autentikasi siap produksi"
+  },
+
+  "Landing": {
+    "title": "Selamat Datang di NextJS 16 Starter",
+    "subtitle": "Aplikasi modern dengan RBAC & i18n siap pakai",
+    "ctaLogin": "Masuk Sekarang",
+    "ctaRegister": "Mulai Sekarang"
+  },
+
+  "Auth": {
+    "login": {
+      "h1": "Masuk ke Akun Anda",
+      "subtitle": "Masukkan kredensial Anda untuk melanjutkan",
+      "button": "Masuk"
+    },
+    "register": {
+      "h1": "Buat Akun Baru",
+      "subtitle": "Bergabunglah dengan kami – hanya butuh satu menit",
+      "button": "Daftar",
+      "success": "Akun berhasil dibuat! Silakan masuk."
+    },
+    "name": "Nama Lengkap",
+    "email": "Alamat Email",
+    "password": "Kata Sandi",
+    "error": "Gagal Masuk",
+    "success": "Sukses",
+    "noAccount": "Belum punya akun?",
+    "createAccount": "Daftar sekarang",
+    "hasAccount": "Sudah punya akun?",
+    "loginLink": "Masuk"
+  },
+
+  "Dashboard": {
+    "welcome": "Selamat datang kembali, {name}!",
+    "role": "Peran Anda: {role}",
+    "adminTitle": "Panel Admin",
+    "staffTitle": "Dasbor Staf",
+    "userTitle": "Dasbor Saya"
+  },
+
+  "Navbar": {
+    "projects": "Proyek",
+    "about": "Tentang Kami",
+    "pricing": "Harga",
+    "login": "Masuk",
+    "logout": "Keluar"
+  },
+
+  "Sidebar": {
+  "dashboard": "Dasbor",
+  "projects": "Proyek",
+  "web": "Web",
+  "settings": "Pengaturan",
+  "logout": "Keluar",
+  "lockTooltip": "Klik untuk Mengunci Sidebar (Tetap)",
+  "unlockTooltip": "Klik untuk kembali ke mode Hover",
+  "appName": "Next16"
+},
+
+  "Common": {
+    "loading": "Memuat...",
+    "error": "Terjadi kesalahan",
+    "success": "Operasi berhasil"
+  },
+
+  "page": {
+  "protected": {
+    "dashboard": {
+      "welcome": "Selamat datang kembali, {name}!",
+      "role": "Peran Anda: {role}",
+      "admin": {
+        "panel": {
+          "title": "Panel Admin",
+          "desc": "Kelola pengguna, peran, dan pengaturan sistem.",
+          "btn": "Pergi ke Admin"
+        },
+        "users": {
+          "title": "Manajemen Pengguna",
+          "desc": "Lihat, edit, dan hapus pengguna.",
+          "btn": "Kelola Pengguna"
+        },
+        "analytics": {
+          "title": "Analitik",
+          "desc": "Lihat statistik dan laporan sistem.",
+          "btn": "Lihat Analitik"
+        }
+      },
+      "user": {
+        "card": {
+          "title": "Selamat datang di Dasbor Anda",
+          "desc": "Ini adalah ruang pribadi Anda. Periksa profil, proyek, dan pengaturan di sidebar."
+        }
+      }
+    }
+  }
+},
+
+
+  "Sidebar": {
+    "dashboard": "Dasbor",
+    "projects": "Proyek",
+    "web": "Web",
+    "users": "Manajemen Pengguna",
+    "settings": "Pengaturan"
+  },
+  "Settings": {
+    "profile": "Profil",
+    "preferences": "Preferensi",
+    "account": "Akun",
+    "display_name": "Nama Tampilan",
+    "email_address": "Alamat Email",
+    "email_notice": "Email dikelola oleh penyedia login Anda.",
+    "save": "Simpan Perubahan",
+    "appearance": "Tampilan",
+    "appearance_desc": "Ubah mode gelap atau terang.",
+    "language": "Bahasa",
+    "language_desc": "Pilih bahasa pilihan Anda.",
+    "security": "Keamanan",
+    "security_desc": "Kelola kata sandi dan autentikasi Anda.",
+    "update_password": "Ubah Kata Sandi",
+    "logout": "Keluar",
+    "logout_desc": "Akhiri sesi Anda saat ini dengan aman.",
+    "logout_button": "Keluar"
+  },
+  
+    "Admin": {
+      "title": "Manajemen Pengguna",
+      "subtitle": "Kelola akses, peran, dan pengguna sistem.",
+      "total_users": "Total Pengguna",
+      "admins": "Admin",
+      "table_user": "Pengguna",
+      "table_role": "Peran",
+      "table_joined": "Bergabung",
+      "table_actions": "Aksi",
+      "unnamed": "Tanpa Nama",
+      "make_admin": "Jadikan Admin",
+      "make_staff": "Jadikan Staf",
+      "make_user": "Jadikan User",
+      "delete": "Hapus",
+      "confirm_delete": "Apakah Anda yakin ingin menghapus pengguna ini?"
+    }
+  
+
+}

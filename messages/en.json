@@ -1,0 +1,150 @@
+{
+  "Metadata": {
+    "title": "NextJS 16 Starter – RBAC & i18n Ready",
+    "description": "Modern Next.js 16 template with Role-Based Access Control, internationalization, Aceternity UI, and production-ready auth"
+  },
+
+  "Landing": {
+    "title": "Welcome to NextJS 16 Starter",
+    "subtitle": "Modern app with RBAC & i18n ready",
+    "ctaLogin": "Login Now",
+    "ctaRegister": "Get Started"
+  },
+
+  "Auth": {
+    "login": {
+      "h1": "Sign In to Your Account",
+      "subtitle": "Enter your credentials to continue",
+      "button": "Sign In"
+    },
+    "register": {
+      "h1": "Create Your Account",
+      "subtitle": "Join us today – it takes only a minute",
+      "button": "Sign Up",
+      "success": "Account created successfully! Please sign in."
+    },
+    "name": "Full Name",
+    "email": "Email Address",
+    "password": "Password",
+    "error": "Authentication Failed",
+    "success": "Success",
+    "noAccount": "Don't have an account?",
+    "createAccount": "Sign up now",
+    "hasAccount": "Already have an account?",
+    "loginLink": "Sign in"
+  },
+
+  "Dashboard": {
+    "welcome": "Welcome back, {name}!",
+    "role": "Your role: {role}",
+    "adminTitle": "Admin Panel",
+    "staffTitle": "Staff Dashboard",
+    "userTitle": "My Dashboard"
+  },
+
+  "Navbar": {
+    "projects": "Projects",
+    "about": "About",
+    "pricing": "Pricing",
+    "login": "Sign In",
+    "logout": "Sign Out"
+  },
+
+  "Sidebar": {
+    "dashboard": "Dashboard",
+    "projects": "Projects",
+    "web": "Web",
+    "settings": "Settings",
+    "logout": "Log Out",
+    "lockTooltip": "Click to Lock Sidebar (Fixed)",
+    "unlockTooltip": "Click to return to Hover mode",
+    "appName": "Next16"
+  },
+
+  "Common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "success": "Operation successful"
+  },
+
+    "page": {
+      "protected": {
+        "dashboard": {
+          "welcome": "Welcome back, {name}!",
+          "role": "Your role: {role}",
+          "admin": {
+            "panel": {
+              "title": "Admin Panel",
+              "desc": "Manage users, roles, and system settings.",
+              "btn": "Go to Admin"
+            },
+            "users": {
+              "title": "User Management",
+              "desc": "View, edit, and delete users.",
+              "btn": "Manage Users"
+            },
+            "analytics": {
+              "title": "Analytics",
+              "desc": "View system statistics and reports.",
+              "btn": "View Analytics"
+            }
+          },
+          "user": {
+            "card": {
+              "title": "Welcome to Your Dashboard",
+              "desc": "This is your personal space. Check profile, projects, and settings in the sidebar."
+            }
+          }
+        }
+      }
+    }
+  
+  ,
+
+
+  "Sidebar": {
+    "dashboard": "Dashboard",
+    "projects": "Projects",
+    "web": "Web",
+    "users": "User Management",
+    "settings": "Settings"
+  },
+  "Settings": {
+    "profile": "Profile",
+    "preferences": "Preferences",
+    "account": "Account",
+    "display_name": "Display Name",
+    "email_address": "Email Address",
+    "email_notice": "Email is managed by your login provider.",
+    "save": "Save Changes",
+    "appearance": "Appearance",
+    "appearance_desc": "Toggle dark or light mode.",
+    "language": "Language",
+    "language_desc": "Select your preferred language.",
+    "security": "Security",
+    "security_desc": "Manage your password and authentication.",
+    "update_password": "Update Password",
+    "logout": "Log Out",
+    "logout_desc": "End your current session safely.",
+    "logout_button": "Log Out"
+  },
+  
+    "Admin": {
+      "title": "User Management",
+      "subtitle": "Manage access, roles, and system users.",
+      "total_users": "Total Users",
+      "admins": "Admins",
+      "table_user": "User",
+      "table_role": "Role",
+      "table_joined": "Joined",
+      "table_actions": "Actions",
+      "unnamed": "Unnamed",
+      "make_admin": "Make Admin",
+      "make_staff": "Make Staff",
+      "make_user": "Make User",
+      "delete": "Delete",
+      "confirm_delete": "Are you sure you want to delete this user?"
+    }
+  
+
+}
